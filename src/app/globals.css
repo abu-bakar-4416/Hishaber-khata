@@ -1,0 +1,115 @@
+@import "tailwindcss";
+
+@layer base {
+  html {
+    font-family: var(--font-hind-siliguri), 'Noto Sans Bengali', system-ui, -apple-system, sans-serif;
+    font-size: 16px;
+    color: #1C2421;
+    background-color: #F4F7F4;
+  }
+
+  button,
+  input,
+  select,
+  textarea {
+    font-family: inherit;
+  }
+}
+
+.font-calligraphy {
+  font-family: var(--font-amiri), 'Traditional Arabic', serif;
+}
+
+.islamic-pattern-bg {
+  background-color: #F4F7F4;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='96' height='96' viewBox='0 0 96 96'%3E%3Cg fill='none' stroke='%230F7A4A' stroke-opacity='0.05' stroke-width='1'%3E%3Cpath d='M48 6 L58 28 L82 28 L66 48 L82 68 L58 68 L48 90 L38 68 L14 68 L30 48 L14 28 L38 28 Z'/%3E%3Ccircle cx='48' cy='48' r='14'/%3E%3Cpath d='M0 48 L14 48 M82 48 L96 48 M48 0 L48 6 M48 90 L48 96'/%3E%3C/g%3E%3C/svg%3E");
+}
+
+.islamic-hero-gradient {
+  background: linear-gradient(135deg, #073D25 0%, #0F7A4A 60%, #0A5735 100%);
+}
+
+.surface-card {
+  background-color: rgba(255, 255, 255, 0.96);
+  border: 1px solid #DCE5E0;
+  border-radius: 1rem;
+  box-shadow: 0 1px 2px rgba(15, 122, 74, 0.03), 0 8px 24px -16px rgba(11, 58, 36, 0.14);
+}
+
+.input-field {
+  width: 100%;
+  min-height: 46px;
+  padding: 0.625rem 0.875rem;
+  border-radius: 0.75rem;
+  border: 1px solid #C9D5CF;
+  background-color: #ffffff;
+  color: #1C2421;
+  transition: border-color 150ms ease, box-shadow 150ms ease;
+}
+
+.input-field:focus {
+  outline: none;
+  border-color: #0F7A4A;
+  box-shadow: 0 0 0 3px rgba(15, 122, 74, 0.12);
+}
+
+.btn-primary {
+  min-height: 48px;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #0D6B40 0%, #0F7A4A 100%);
+  color: #ffffff;
+  font-weight: 600;
+  padding: 0.75rem 1.25rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  cursor: pointer;
+  box-shadow: 0 6px 18px -6px rgba(15, 122, 74, 0.45);
+  transition: filter 150ms ease, transform 100ms ease;
+}
+
+.btn-primary:hover:not(:disabled) {
+  filter: brightness(0.94);
+}
+
+.btn-primary:active:not(:disabled) {
+  transform: scale(0.99);
+}
+
+.btn-secondary {
+  min-height: 48px;
+  border-radius: 12px;
+  background-color: #ffffff;
+  color: #1C2421;
+  border: 1.5px solid #D1DBD6;
+  font-weight: 600;
+  padding: 0.75rem 1.25rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  cursor: pointer;
+  transition: background-color 150ms ease, border-color 150ms ease;
+}
+
+.btn-secondary:hover:not(:disabled) {
+  background-color: #EEF3F0;
+  border-color: #BCC9C2;
+}
+
+@media print {
+  body {
+    background: #ffffff !important;
+  }
+  .no-print {
+    display: none !important;
+  }
+  .print-only {
+    display: block !important;
+  }
+  .surface-card {
+    box-shadow: none !important;
+    border-color: #d1d5db !important;
+  }
+}
